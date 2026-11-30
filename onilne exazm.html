@@ -1,0 +1,87 @@
+<html>
+<head>
+<title>online exam</title>
+</head>
+<body>
+<style>
+body {
+    background-color: lightcyan;
+}
+</style>
+<center><h1>ONLINE EXAM</h1></center>
+<form name="exam" onsubmit="return submitExam()">
+<label>NAME :</label>
+<input type="text" id="name" name="name"><br><br>
+
+<label>REGISTER N0:</label>
+<input type="number" id="number" name="register"><br><br>
+
+<label>DATE:</label>
+<input type="date" name="date"><br><br>
+
+<center><h2>QUESTIONS</H2></center>
+
+<label>1.WHAT DOES HTML STAND FOR?</label><br><br>
+<input type="radio" name="q1" value="A">hyper text markup language<br>
+<input type="radio" name="q1" value="B">high text markup language<br>
+<input type="radio" name="q1" value="C">simple text markup language<br>
+<input type="radio" name="q1" value="D">text markup language<br>
+
+<label>2.HOW MANY HEADING TAGS ARE AVAILABLE IN HTML?</label><br><br>
+<input type="radio" name="q2" value="A">6<br>
+<input type="radio" name="q2" value="B">4<br>
+<input type="radio" name="q2" value="C">3<br>
+
+<label>3.WHAT IS THE DIFFERENCE B?W OPENING AND CLOSING TAGS?</label><br><br>
+<input type="radio" name="q3" value="A">both having slash<br>
+<input type="radio" name="q3" value="B">closing tag has a slash<br>
+<input type="radio" name="q3" value="C">there is no difference<br>
+
+<label>4.WHICH TAG IS USED TO CREATE HYPERLINK?</label><br><br>
+<input type="radio" name="q4" value="A">&lt;a&gt;<br>
+<input type="radio" name="q4" value="B">&lt;p&gt;<br>
+<input type="radio" name="q4" value="C">&lt;h1&gt;<br>
+
+<label>5.WHIACH TAG IS USED TO INSERT IMAGE </label><br><br>
+<input type="radio" name="q5" value="A">&lt;img&gt;<br>
+<input type="radio" name="q5" value="B">&lt;table&gt;<br>
+<input type="radio" name="q5" value="C">&lt;body&gt;<br>
+
+<center><input type="submit" value="submit"><input type="reset" value="reset"></center>
+</form>
+
+<script>
+
+function submitExam() 
+{
+if(document.exam.name.value==""||document.exam.name.value==null)
+{
+alert("name cant be blank");
+return false;
+}
+
+if(document.exam.register.value==""||document.exam.register.value==null)
+{
+alert("registration number in invalid or cant be blank");
+return false;
+}
+
+var m=0;
+if(document.exam.q1.value=="A")
+m=m+1;
+if(document.exam.q2.value=="A")
+m=m+1;
+if(document.exam.q3.value=="B")
+m=m+1;
+if(document.exam.q4.value=="A")
+m=m+1;
+if(document.exam.q5.value=="A")
+m=m+1;
+alert("never ever attend the exam"+m+ "/5");
+return false;
+}
+
+</script>
+
+</body>
+</html>
